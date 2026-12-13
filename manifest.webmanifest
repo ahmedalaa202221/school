@@ -1,15 +1,20 @@
 {
-  "name": "مشوار – تتبع باص المدرسة",
+  "id": "./",
+  "name": "مشوار – تطبيق مدرسة الأفق",
   "short_name": "مشوار",
+  "description": "تطبيق واحد للإدارة وأولياء الأمور وقادة الباصات والموظفين: تتبع الباصات، الإشعارات، والحضور بالبصمة وكود QR.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./#parent",
+  "start_url": "./?src=app",
   "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#ffc20e",
   "theme_color": "#ffc20e",
+  "categories": ["education", "productivity"],
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
